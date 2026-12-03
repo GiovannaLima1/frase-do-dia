@@ -26,7 +26,7 @@ https://snack.expo.dev/@limagiovanna1/inicio-do-dia
 ## Como instalar e rodar
 
 ### Opção 1: Direto no Expo Snack (sem instalar nada no computador)
-1. Acesse o link do projeto no Expo Snack: `https://snack.expo.dev/@limagiovanna1/inicio-do-dia`.
+1. Acesse o link do projeto no Expo Snack: `https://snack.expo.dev/@limagiovanna1/frase-do-dia`.
 2. Teste na prévia **Web** ou abra a aba **My Device** e escaneie o QR Code com o aplicativo **Expo Go** no celular (recomendado para testar notificações reais no dispositivo).
 3. Confira o painel de **Logs** na parte inferior do Snack para verificar que o app abre e executa sem erros.
 
@@ -49,8 +49,3 @@ https://snack.expo.dev/@limagiovanna1/inicio-do-dia
    npx expo start
    ```
 5. Abra o QR Code exibido no terminal ou navegador usando o aplicativo **Expo Go** no seu smartphone (ou rode em emulador Android/iOS).
-
-## Entrega acadêmica
-- **Professor:** Prof. Dionésio (`prof.dionesio@gmail.com`)
-- **Assunto do e-mail:** `Trabalho React Native - Nome do aluno - Turma`
-- **Tecnologia escolhida:** Notificações (`expo-notifications`)
