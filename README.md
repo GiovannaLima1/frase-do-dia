@@ -33,11 +33,11 @@ https://snack.expo.dev/@limagiovanna1/inicio-do-dia
 ### Opção 2: Rodar localmente no computador
 1. Baixe ou clone este repositório no seu computador:
    ```bash
-   git clone [https://github.com/GiovannaLima1/SEU-REPOSITORIO.git](https://github.com/GiovannaLima1/SEU-REPOSITORIO.git)
+   git clone [https://github.com/GiovannaLima1/frase-do-dia.git](https://github.com/GiovannaLima1/frase-do-dia.git)
    ```
 2. Acesse a pasta do projeto:
    ```bash
-   cd SEU-REPOSITORIO
+   cd frase-do-dia
    ```
 3. Instale as dependências:
    ```bash
